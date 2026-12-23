@@ -1,0 +1,11 @@
+{
+  "title": "$:/plugins/plandalf/checkout",
+  "name": "Plandalf",
+  "author": "Plandalf",
+  "description": "Buy buttons, inline Checkouts and Deadline timers",
+  "version": "1.0.0",
+  "plugin-type": "plugin",
+  "stability": "STABILITY_2_STABLE",
+  "source": "https://github.com/plandalf/tiddlywiki-plandalf",
+  "list": "readme settings license"
+}

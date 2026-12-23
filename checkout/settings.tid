@@ -1,0 +1,11 @@
+title: $:/plugins/plandalf/checkout/settings
+
+Plandalf host (default admin.plandalf.dev) <$edit-text tiddler="$:/config/Plandalf/Host" default="admin.plandalf.dev" tag="input"/>
+
+Deadline timers need your shop's own Plandalf host. Save and reload after changing hosts.
+
+Mode <$select tiddler="$:/config/Plandalf/Mode" default="live"><option value="live">Live</option><option value="test">Test</option></$select>
+
+Add your site's address in Plandalf under Settings > Advanced > Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test.
+
+<$checkbox tiddler="$:/config/Plandalf/Always" checked="yes" unchecked="no" default="no">Load on every page</$checkbox>
